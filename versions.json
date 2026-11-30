@@ -1,0 +1,122 @@
+{
+  "_info": "Automatisch erzeugt vom vBerryX-Update-Bot. Die Berry-Scripts lesen diese Datei für den Update-Hinweis in der Server-Konsole.",
+  "updated": "2026-11-30T18:44:35.039Z",
+  "download": "https://portal.cfx.re/assets/granted-assets",
+  "scripts": {
+    "BerryWash": {
+      "version": "2.19.0",
+      "notes": "Sicherheit, Performance, Konfiguration",
+      "date": "2026-11-30"
+    },
+    "BerryFuel": {
+      "version": "3.3.0",
+      "notes": "Mehrsprachigkeit Deutsch / Englisch",
+      "date": "2026-11-30"
+    },
+    "BerryBusiness": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerryJobs": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerryHunt": {
+      "version": "1.1.0",
+      "notes": "Ernte komplett serverseitig: Der Client meldet nur noch die Netz-ID des Tiers (Callback berryhunt:harvestAnimal). Der Server prüft Existenz, Ped-Typ, Modell (Config.Animals), …",
+      "date": "2026-11-30"
+    },
+    "berryJunk": {
+      "version": "1.1.0",
+      "notes": "serverseitige Pruefungen (Haendler-Distanz, Mindest-Suchdauer, Werkzeug-Bruch), neue Config-Optionen",
+      "date": "2026-11-30"
+    },
+    "BerryDispatch": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerryJail": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerryMedic": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerryRobbery": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerryDrugs": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerryGangs": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerryAdmin": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerryGuard": {
+      "version": "2.0.0",
+      "notes": "neue Module economy, aimbot, statebag, eventflood, cheatcommands, menutxd, protect, joincheck, trust; Bans 2.0 (Ban-IDs, Sperr-Karte, Ban-Sync); Event-Schutz-Bibliothek; …",
+      "date": "2026-11-30"
+    },
+    "BerryLogs": {
+      "version": "1.1.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerrySpawn": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerryLoading": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerryWorld": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "berryHud": {
+      "version": "3.1.0",
+      "notes": "native HUD hiding no longer re-sends the minimap scaleform every frame, ESC fallback only runs while the editor is open, new config options (command, intervals, native HUD, …",
+      "date": "2026-11-30"
+    },
+    "BerryPhone": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerryRadio": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerryKeys": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    },
+    "BerryID": {
+      "version": "1.0.0",
+      "notes": "",
+      "date": "2026-11-30"
+    }
+  }
+}
