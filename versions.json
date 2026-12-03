@@ -1,6 +1,6 @@
 {
   "_info": "Automatisch erzeugt vom vBerryX-Update-Bot. Die Berry-Scripts lesen diese Datei für den Update-Hinweis in der Server-Konsole.",
-  "updated": "2026-12-03T21:05:59.720Z",
+  "updated": "2026-12-03T21:16:20.040Z",
   "download": "https://portal.cfx.re/assets/granted-assets",
   "scripts": {
     "BerryWash": {
@@ -109,9 +109,9 @@
       "date": "2026-11-30"
     },
     "berryHud": {
-      "version": "3.1.0",
-      "notes": "native HUD hiding no longer re-sends the minimap scaleform every frame, ESC fallback only runs while the editor is open, new config options (command, intervals, native HUD, …",
-      "date": "2026-11-30"
+      "version": "3.2.0",
+      "notes": "Überarbeitetes Design",
+      "date": "2026-12-03"
     },
     "BerryPhone": {
       "version": "1.0.0",
