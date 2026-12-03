@@ -1,6 +1,6 @@
 {
   "_info": "Automatisch erzeugt vom vBerryX-Update-Bot. Die Berry-Scripts lesen diese Datei für den Update-Hinweis in der Server-Konsole.",
-  "updated": "2026-12-03T21:50:37.889Z",
+  "updated": "2026-12-03T21:58:31.444Z",
   "download": "https://portal.cfx.re/assets/granted-assets",
   "scripts": {
     "BerryWash": {
@@ -109,8 +109,8 @@
       "date": "2026-11-30"
     },
     "berryHud": {
-      "version": "4.0.0",
-      "notes": "Kostenlos und Open Source",
+      "version": "4.1.0",
+      "notes": "Währung passend zur Sprache",
       "date": "2026-12-03",
       "download": "https://github.com/vBerryX/berryHud/releases/latest"
     },
