@@ -1,6 +1,6 @@
 {
   "_info": "Automatisch erzeugt vom vBerryX-Update-Bot. Die Berry-Scripts lesen diese Datei für den Update-Hinweis in der Server-Konsole.",
-  "updated": "2026-12-03T18:33:06.495Z",
+  "updated": "2026-12-03T20:59:17.060Z",
   "download": "https://portal.cfx.re/assets/granted-assets",
   "scripts": {
     "BerryWash": {
@@ -9,9 +9,9 @@
       "date": "2026-12-03"
     },
     "BerryFuel": {
-      "version": "3.3.0",
-      "notes": "Mehrsprachigkeit Deutsch / Englisch",
-      "date": "2026-11-30"
+      "version": "3.4.0",
+      "notes": "Überarbeitetes Design",
+      "date": "2026-12-03"
     },
     "BerryBusiness": {
       "version": "1.0.0",
